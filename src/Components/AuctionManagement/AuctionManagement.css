@@ -1,0 +1,276 @@
+.am-container {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  padding: 20px;
+  font-family: 'Poppins', sans-serif;
+}
+
+.am-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: white;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  margin-bottom: 30px;
+}
+
+.am-header h1 {
+  color: #333;
+  margin: 0;
+  font-size: 2.2rem;
+  font-weight: 700;
+}
+
+.am-add-btn {
+  background: linear-gradient(135deg, #4CAF50 0%, #45a049 100%);
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.am-add-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(76, 175, 80, 0.3);
+}
+
+.am-filters {
+  display: flex;
+  gap: 15px;
+  background: white;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  margin-bottom: 30px;
+  flex-wrap: wrap;
+}
+
+.am-filter-btn {
+  background: #f8f9fa;
+  border: 2px solid #e9ecef;
+  color: #333;
+  padding: 10px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.am-filter-btn:hover {
+  border-color: #667eea;
+  background: #e8f2ff;
+}
+
+.am-filter-btn.active {
+  background: #667eea;
+  color: white;
+  border-color: #667eea;
+}
+
+.am-auctions-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+  gap: 20px;
+}
+
+.am-auction-card {
+  background: white;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+}
+
+.am-auction-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.15);
+}
+
+.am-auction-image {
+  position: relative;
+  height: 200px;
+  overflow: hidden;
+}
+
+.am-auction-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.am-status-badge {
+  position: absolute;
+  top: 15px;
+  right: 15px;
+  color: white;
+  padding: 5px 12px;
+  border-radius: 20px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+.am-start-overlay {
+  position: absolute;
+  bottom: 12px;
+  left: 12px;
+  background: linear-gradient(135deg, #28a745 0%, #34c759 100%);
+  color: white;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 700;
+  box-shadow: 0 6px 18px rgba(40, 167, 69, 0.25);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.am-start-overlay:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 22px rgba(40, 167, 69, 0.35);
+}
+
+.am-start-overlay:disabled {
+  opacity: 0.6;
+  cursor: default;
+  box-shadow: none;
+}
+
+.am-auction-content {
+  padding: 20px;
+}
+
+.am-auction-content h3 {
+  color: #333;
+  margin: 0 0 10px 0;
+  font-size: 1.3rem;
+  font-weight: 600;
+}
+
+.am-description {
+  color: #666;
+  margin: 0 0 15px 0;
+  font-size: 0.9rem;
+  line-height: 1.4;
+}
+
+.am-auction-details {
+  margin-bottom: 20px;
+}
+
+.am-detail-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 0;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.am-detail-row:last-child {
+  border-bottom: none;
+}
+
+.am-label {
+  color: #666;
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+
+.am-value {
+  color: #333;
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+.am-value.winner {
+  color: #28a745;
+}
+
+.am-auction-actions {
+  display: flex;
+  gap: 10px;
+}
+
+.am-action-btn {
+  flex: 1;
+  padding: 10px 15px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 0.9rem;
+  transition: all 0.3s ease;
+}
+
+.am-action-btn.view {
+  background: #667eea;
+  color: white;
+}
+
+.am-action-btn.view:hover {
+  background: #5a6fd8;
+  transform: translateY(-2px);
+}
+
+.am-action-btn.edit {
+  background: #ffc107;
+  color: #333;
+}
+
+.am-action-btn.edit:hover {
+  background: #e0a800;
+  transform: translateY(-2px);
+}
+
+.am-loading {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 200px;
+  color: white;
+  font-size: 1.2rem;
+}
+
+.am-empty {
+  grid-column: 1 / -1;
+  text-align: center;
+  background: white;
+  padding: 60px 20px;
+  border-radius: 15px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+.am-empty p {
+  color: #666;
+  font-size: 1.1rem;
+  margin-bottom: 20px;
+}
+
+@media (max-width: 768px) {
+  .am-header {
+    flex-direction: column;
+    gap: 20px;
+    text-align: center;
+  }
+  
+  .am-header h1 {
+    font-size: 1.8rem;
+  }
+  
+  .am-filters {
+    justify-content: center;
+  }
+  
+  .am-auctions-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .am-auction-actions {
+    flex-direction: column;
+  }
+}
